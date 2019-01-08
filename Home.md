@@ -1,0 +1,3 @@
+Welcome to the serpent-tools wiki!
+
+All of our documentation is hosted on [`readthedocs`](https://serpent-tools.readthedocs.io/en/latest), so please look there for [examples](https://serpent-tools.readthedocs.io/en/latest/examples/index.html) or detailed information on the [API](https://serpent-tools.readthedocs.io/en/latest/api/index.html). This wiki serves as a standin for a project website. Here you will find contact information, as well as the development road-map for the near and far future.
