@@ -6,4 +6,4 @@ All of our documentation is hosted on [`readthedocs`](https://serpent-tools.read
 If you want to receive updates regarding the release of this project, please fill out the form at https://pwp.gatech.edu/core/contact-us/ to get in touch with us. Emails will be fairly infrequent and pertain to releases of the project.
 
 # Events
-[`@drewejohnson`](https://github.com/drewejohnson) will be giving a workshop at the [ANS Student Conference](http://studentconf.ans.org/workshops/) in April. The conference is hosted at Virginia Commonwealth University from April 4-6th. Seating is limited, and registration is yet to open.
+[`@drewejohnson`](https://github.com/drewejohnson) will be giving a workshop at the [ANS Student Conference](http://studentconf.ans.org/workshops/) in April. The conference is hosted at Virginia Commonwealth University from April 4-6th. Seating is limited, and registration is open.
