@@ -6,4 +6,6 @@ All of our documentation is hosted on [`readthedocs`](https://serpent-tools.read
 If you want to receive updates regarding the release of this project, please fill out the form at https://pwp.gatech.edu/core/contact-us/ to get in touch with us. Emails will be fairly infrequent and pertain to releases of the project.
 
 # Events
-[`@drewejohnson`](https://github.com/drewejohnson) will be giving a workshop at the [ANS Student Conference](http://studentconf.ans.org/workshops/) in April. The conference is hosted at Virginia Commonwealth University from April 4-6th. Seating is limited, and registration is open.
+Georgia Institute of Technology is hosting the the 9th Annual Serpent User's Group Meeting October 14-17th. There will be a `serpentTools` workshop the first day, going over basic to advanced usage. Registration can be found at http://pwp.gatech.edu/core/serpent-user-group-meeting/
+
+[`@drewejohnson`](https://github.com/drewejohnson) will be giving a workshop at the [2019 ANS Student Conference](http://studentconf.ans.org/workshops/) in April. The conference is hosted at Virginia Commonwealth University from April 4-6th. Seating is limited, and registration is open. Slides are available at the [`ans-student19-serpentTools` repository](https://github.com/drewejohnson/ans-student19-serpenttools)
