@@ -2,6 +2,8 @@
 G. Pereira, A. Johnson, Y. Bilodid, E. Fridman, and D. Kotlyar, "*Applying the Serpent-DYN3D code sequence for the decay heat analysis of metallic fuel sodium fast reactor*." [Annals of Nuclear Energy (2019)](https://doi.org/10.1016/j.anucene.2018.11.020)
 
 # Conference
+C. Kazaroff and A. Johnson and D. Kotlyar and J. Parker, "*Economic Benefits of Higher Enriched Assays for 24-month Cycle Length*," in proceedings of Global/Top Fuel 2019, Seattle, WA, 2019
+
 A. Johnson and D. Kotlyar, "*Prediction of Spatial Flux Through Depletion*," in proceedings of ANS M&C 2019: Bridging Theory and Applications, Portland, OR, 2019
 
 A. Johnson and D. Kotlyar, "*serpent-tools: A Python Package for Expediting Analysis with Serpent Data*," in proceedings of ANS M&C 2019: Bridging Theory and Applications, Portland, OR, 2019
