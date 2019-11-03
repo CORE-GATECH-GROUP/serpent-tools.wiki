@@ -5,6 +5,8 @@ All of our documentation is hosted on [`readthedocs`](https://serpent-tools.read
 # Contact
 If you want to receive updates regarding the release of this project, please fill out the form at https://pwp.gatech.edu/core/contact-us/ to get in touch with us. Emails will be fairly infrequent and pertain to releases of the project.
 
+For general questions on using `serpentTools`, we have a [dedicated page in the official Serpent wiki](https://ttuki.vtt.fi/serpent/viewforum.php?f=30&sid=6d2dc6926d6dc4b31e22881c8c09dc5c). Please feel free to drop in and ask any questions you may have
+
 # Events
 Georgia Institute of Technology is hosting the the 9th Annual Serpent User's Group Meeting October 14-17th. There will be a `serpentTools` workshop the first day, going over basic to advanced usage. Registration can be found at http://pwp.gatech.edu/core/serpent-user-group-meeting/
 
