@@ -1,4 +1,6 @@
 # Journal
+M. Krecicki and D. Kotlyar, "*Low enriched nuclear thermal propulsion neutronic, thermal hydraulic, and system design space analysis*." [Nuclear Engineering and Design (2020)](https://doi.org/10.1016/j.nucengdes.2020.110605)
+
 A. Johnson and D. Kotlyar, "*A Transport-Free Method for Predicting the Post-Depletion Spatial Neutron Flux Distribution*." [Nuclear Science and Engineering (2019)](https://doi.org/10.1080/00295639.2019.1661171)
 
 G. Pereira, A. Johnson, Y. Bilodid, E. Fridman, and D. Kotlyar, "*Applying the Serpent-DYN3D code sequence for the decay heat analysis of metallic fuel sodium fast reactor*." [Annals of Nuclear Energy (2019)](https://doi.org/10.1016/j.anucene.2018.11.020)
